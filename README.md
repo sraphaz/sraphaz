@@ -30,6 +30,14 @@
 
 <img src="./profile/top-langs.svg" alt="Top Languages" width="350"/>
 
+<a href="https://ghfind.com/en/u/sraphaz">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/sraphaz?theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://ghfind.com/api/card/sraphaz?theme=light">
+    <img alt="ghfind developer card for sraphaz" src="https://ghfind.com/api/card/sraphaz?theme=dark" width="720">
+  </picture>
+</a>
+
 </div>
 
 ---
