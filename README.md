@@ -31,10 +31,7 @@
 <img src="./profile/top-langs.svg" alt="Top Languages" width="350"/>
 
 <a href="https://ghfind.com/u/sraphaz?ref=badge">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/sraphaz?theme=dark" />
-    <img src="https://ghfind.com/api/card/mini/sraphaz?theme=light" alt="GitHub Roast score card" width="440" />
-  </picture>
+  <img src="https://ghfind.com/api/card/mini/sraphaz?theme=dark" alt="GitHub Roast score card" width="440" />
 </a>
 
 </div>
