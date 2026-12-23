@@ -26,13 +26,13 @@
 
 <div align="center">
 
-<img src="./profile/stats.svg" alt="GitHub Stats" width="400"/>
-
-<img src="./profile/top-langs.svg" alt="Top Languages" width="350"/>
-
 <a href="https://ghfind.com/u/sraphaz?ref=badge">
   <img src="https://ghfind.com/api/card/mini/sraphaz?theme=dark" alt="GitHub Roast score card" width="440" />
 </a>
+
+<img src="./profile/stats.svg" alt="GitHub Stats" width="400"/>
+
+<img src="./profile/top-langs.svg" alt="Top Languages" width="350"/>
 
 </div>
 
